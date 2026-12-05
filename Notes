@@ -61,15 +61,36 @@ client->Production environment->pre-production environment->test environment->De
 >actually the application and the database server is in the private network
 so now to access this we need the webserver between client and application.
 
->Browser need two names Hostname and IP address:
+>Browser need two things names are Hostname(or Domain name) and IP address:
 The hostname is provided by the user where as the IP address is provided by the
 DNS where it is the collection of hostnames and IP address
 DNS: where it coneverts the hostname into IP and IP to hostname
+
 >Flow:
-when request is provided by the user it reachs the local DNS if there is not present in that
-it forwards to the root name server(RNS : this identify that .com, .in, .edu etc) this directs to the Top level Domain
-Name Server: this helps to identify the domain name from here it reachs the SOA where this as the 
-IP address.
+when request is provided by the user it reachs the local DNS(/etc/host local host path in laptop) if there is not present in that
+it forwards to the root name server(RNS : this identify that .com, .in, .edu, .org etc) this directs to the Top level Domain
+Name Server: this helps to identify the domain name from( all domains example we will have many) here it reachs the SOA(start of authority) 
+where this as the IP address.
+
+once we get the ip address like we ask for the google.com it should vist google so
+now if it should vist google we have the security right.
+That security is known as Firewall
+
+Data packets:so our request is traveling in the form of data packets that hold the data about the request
+like ip address and the who sent the request all that.
+if we want to access the website we need to access by the protocols like http,https
+
+>Firewall: It stops the unauthorized access to the network like Allow/Deny
+http:80/ not secure connection, https:443/ secure connection to website, SSH:22/ Connect to Linux Machine,
+RDP:3389/ Connect to windows machine.
+
+>Firewall check which protocol is used like http or https 
+
+>Loadbalancer: To distribute the trafic or the load(here it follows the round robin method)
+
+>
+
+
 
 
 
