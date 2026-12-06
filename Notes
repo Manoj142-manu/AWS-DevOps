@@ -88,10 +88,16 @@ RDP:3389/ Connect to windows machine.
 
 >Loadbalancer: To distribute the trafic or the load(here it follows the round robin method)
 
->
-
-
-
+>HTTP: Hyper Text Transfer Protocol: http transfer the data to and fro from browser to server and vice versa
+HTTP default port number is 80
+note: http://google.com
+      protocol://domainname:Prot (we need to put port to access the website)
+HTTP: status codes
+404= Page not found
+500= Internal Server Error
+503= Service Unavailable
+200= Page found/sucess
+For Customers it should be always a default port number 80 and 443
 
 
 
