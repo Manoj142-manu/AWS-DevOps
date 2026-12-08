@@ -99,6 +99,19 @@ HTTP: status codes
 200= Page found/sucess
 For Customers it should be always a default port number 80 and 443
 
+Note: to establish the connection between two host or servers we TCP and UDP where the 
+TCP is the reliable connection when compared with the UDP
+ex: metro train track is the TCP on that the trains move like http,https,ssh..
+
+On-Premises: the data centers maintained by the own organization person is called on premises
+
+Note:To overcome the Traditional Architecture (hardware->OS->Application) we got virtualization
+
+Virtualization: hardware->hypervisor->VM's
+hypervisor- it is the vertualization layer 
+(P2V Migration : physical to vertualization)
+(see the types of virtualization)
+
 
 
 
