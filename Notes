@@ -114,6 +114,38 @@ hypervisor- it is the vertualization layer
 
 
 
+AWS has Global Infrastructure
+AWS is Providing Infractructure as a Service
+AWS has DataCenters in 33+ Places
+AWS is using XEN virtualization Technology
+Cloud is present in the remote location (as we are connecting from our locations)
+Remote location contains DataCenters
+DataCenter contains Infrastructure
+Infrastructure contains Servers, storages, DB's, Network etc.
+We need inertnet to connect to the Cloud
+AWS is a Cloud Provider, who Provides Infrastructure as a Service
+AWS is a Group of services 
+AWS Management Console: to the user to connect the aws data centers we need console
+and to access the services we need console.
+
+Cloud: The Cloud is a Distributed collection of Servers that host softwares and infrastructure and 
+it is access over the internet
+
+Cloud Computing: Instead of doing computer on local machine/ on -premises, now you
+are doing computing in Remote Location(Cloud) that is called Cloud Computing
+
+Deployment Models in cloud(Types of Cloud): Public, Private, and Hybrid cloud
+Public: the provider services which are accessed by everyone (ex: aws ,azure)
+Private: the provider services which are accessed by the winthin the Organization(ex: IBM, Oracle)
+Hybrid: It is the combination of the both Public and Private.
+
+Service Models:
+1. IAAS
+2. PAAS
+3. SAAS
+
+
+
 
 
 
