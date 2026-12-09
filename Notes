@@ -144,8 +144,33 @@ Service Models:
 2. PAAS
 3. SAAS
 
+Note:
+Shared Responsibility Model 
 
+>IAAS :In IAAS model the customer is responsible for the application, Data, and OS
+and the virtualization, DC and Network is responsible by provider.
+>AWS service:
+1. EC2:Elastic computing cloud: is a service where the servers or the VM's are created.
+standard def: EC2 is a AWS service where you can launch EC2 instances (to launch we need 7 steps)
 
+>PAAS: In this customer is responsible for application, Data and provider is resposible
+for the OS, virtualization and DC, Network.
+ex: Azure (azure first started as PAAS and now it as IAAS also)
+
+>SAAS: here Everything is maintained by the provider like the application it gives just use it.
+ex: webx, Dropbox, google drive etc..
+
+>AWS service:
+1. EC2:Elastic computing cloud: is a service where the servers or the VM's are created.
+AWS does'nt have any access inside the VM
+standard def: EC2 is a AWS service where you can launch EC2 instances (to launch we need 7 steps)
+
+2. Elasticbeanstalk: Easy and quick deployment of applications in AWS
+
+Note: Features:
+Elasticity
+Scalability
+High Availability
 
 
 
