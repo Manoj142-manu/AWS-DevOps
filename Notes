@@ -168,12 +168,31 @@ standard def: EC2 is a AWS service where you can launch EC2 instances (to launch
 2. Elasticbeanstalk: Easy and quick deployment of applications in AWS
 
 Note: Features:
-Elasticity
-Scalability
+Elasticity: Increasing and decreasing the number of EC2 instances based on the load 
+Elasticity is short term 
+* Elasticity can be achived in AWS using Auto-Scaling
+Auto- Scaling = scale out and scale in (scale out:adding or increasing, scale in: removing, decreasing)
+Use the same type of instances in Auto-scaling
+Elasticity is also called as Horizontal Scaling
+
+Scalability: Increasing the capacity of the server is called Scalability
+Scalability is long term
+Scalability=Scale UP(Increase) and Scale Down(decrease)
+Scalability can be achive in AWS using (By changing the instance type)
+Instance type = is the combination of CPU and Memory
 High Availability
+Scalability is also called the vertical scaling.
 
 
+High Availability: The period of time the service is avilable to the customer is called HA
+The period of time the service is NOT available to the customer is called Downtime
+High availability should maintain three principles (RMF)
+Redundancy=Duplicate/Having same application in different instances
+Load balancer do the health checks for application not server LB is doing monitoring
+Monitoring= LB will check if application is reachable or not using health checks
+Failover= If one server goes down, other server will take the request sent by LB
 
-
-
+Note: To maintain the zero downtime we need auto-scaling
+*auto scaling is used to achive the fault tolerance.
+SLA :Service level agreement (in this agreement 99.999% delivery is the standard downtime)
         
