@@ -195,4 +195,32 @@ Failover= If one server goes down, other server will take the request sent by LB
 Note: To maintain the zero downtime we need auto-scaling
 *auto scaling is used to achive the fault tolerance.
 SLA :Service level agreement (in this agreement 99.999% delivery is the standard downtime)
+
+AWS service:
+> Regions: It's a geographical area, Ex AWS-Region= Mumbai
+The Regions are the place where the AWS has its Infrastucture.
+A Regions has multiple AZ's
+Instancees are launched in AZ's
+Every region as unique code (Mumbai = ap-south-1)
+There three AZ's ap-south-1a, ap-south-1b, ap-south-1c.
+
+> Availability Zone : It is a simply a DataCenter i.e Infractucture (AZ)
+There three AZ's ap-south-1a, ap-south-1b, ap-south-1c.
+AZ's network are inter-connected 
+AZ's are sync with each other (network) not data
+Best practise is to distributed the instances across multiple AZ's.
+Very very less chances that AZ goes down 
+Low Latency = Good (if page response is good )
+High Latency = Bad  (if the page response is bad)
+
+Note: Two Regions don't comunicate with each other in default but they can if required
+Load Balancer is specific to Region not AZ
+EC2 instance is specific to Region and AZ
+
+VPC: Virtual Private Cloud:
+2 VPC's cannot communicate with each other by default if required yes
+Every region as default VPC
+
+
+
         
