@@ -221,6 +221,79 @@ VPC: Virtual Private Cloud:
 2 VPC's cannot communicate with each other by default if required yes
 Every region as default VPC
 
+11)
+
+Note:
+> The AWS services can be either Regional or Global 
+>EC2 is the Regional Service and the most of the services are the regional in the AWS
+
+>AWS Service:
+ELB : Elastic load Balancer: which distribute the traffic to multiple EC2 instances across AZ's
+* ELB is completely managed by AWS 
+* ELB is a Service not a Server
+* You cannot login to ELB, you can access ELB with DNS
+* The ELB doesnt have any AZ's, it is created at Regional Level
+
+ElasticBeanStalk=Easy and quick deployment of application in AWS
+* In General PASS-> You dont have any ccontrol on the Servers
+* Backbone of Beanstalk is EC2:
+In AWSBeanStalk->we have full control on the EC2 instances launched by BeanStalk.
+It is not recommend we to manage those EC2 instances 
+BeanStalk handles EC2 instances behalf of us.
+
+LightSail= If you want to setup and create virtual lightsail instance which already has 
+everything installed (Wordpress, Gitlab. Drupal, Nodejs, Nginx etc)
+Disadvantage is that there is no auto scaling
+
+Lambda: It is Serverless and so you can run the Code without Server
+Automation means we need to think of lambda for this we need code with the functions
+
+Event Bridge: It get track of the events in the AWS like launch EC2 or Terminate or stop like that 
+and this help to make automation this can triger to the lambda like the instruction
+*This invoke the lambda for the particular action like Start EC2 or Stop EC2
+
+12)
+
+Floopy->2MB
+CD's->700Mb
+DVD's->4.7GB
+Pen Drives->128GB
+Hard Disks->2Tb
+
+S3-Simple Storage Service: It is the storage which is unlimited 
+It is the serverless and it can store any type of files
+In S3 we create the Bucket(i.e like Folder), Objects(i.e like Files), Key(i.e like Id of the file)
+Bucket: It is the container of the objects
+Object: Object is the file 
+Key : Name of the file/Object
+S3 is Object Based Storage and Regional where here only we access not run or do something
+For the static website we can better to use the S3 instead of using the EC2 because
+the S3 is the serverless so all maintained by the AWS so here just create the Bucket->
+Upload files->Enable static website->here S3 provide the URL
+SNS: Simple Notification Service
+SES: Simple Email Service
+SQS: Simple Queue Service 
+
+(EBS comes under the EC2 service only.)
+EBS: Elastic Block Storage: Hard Disk = Volume = EBS Volume it is the block based storage
+When launch the EC2 instance we will have the Root Volume(example c-drive) where in that we will have or ccontain OS
+and we can have Additional volume (example D-Drive)
+EBS is a centeralized storage we can Attach and Detach the volume as required 
+EC2 supports the Server side Os not the client side 
+When we launch the EC2 instance the OS with Win will ahve 30 GB volume where as if it's 
+Linux then it will have the 8/10GB as the root volume 
+The maximum volume we can set is that 16TB
+root volume= /dev/sda1
+To increase the volume we don't want any server down time like we don't want down time EC2 instance
+you can not decrease the Volume created so if any wrong we can Delete the created volume
+again create the volume as required and attach it.
+EC2 and created volumes should be in the same AZ's
+
+
+
+
+
+
 
 
         
