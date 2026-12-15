@@ -305,7 +305,7 @@ If we wnat to give shared data in different regions then we need the Replication
 (ex: bangl we have the EFS but in MI we can't acccess this EFS if we want same data then we need to replicate it)
 
 
-SNOWFAMILY: It is the service provided by the AWS
+SNOWFAMILY: It is the service provided by the AWS physical data transfer
 It as three devices (you get the physical box to upload the data in datacenter then send that to AWS)
 As if we want to upload the data to s3 in online we take lot of time to over come we have the SnowFamily
 SnowCene->It supports 8TB
@@ -316,6 +316,7 @@ Glacier= Arcchive Purpose (to zip the data which need in future but not in the p
 It is the that not frequently used or accessed
 
 Storage Gateway: It is used to make user that to connect the any storage service as there D-drive 
+It is the Hybried storage when ever the on-primes storage getting full frequently we can use this.
 
 RDS-Relational Database Service:It is the service where we can setup, configure, maintain and manage the
 Database.
@@ -323,11 +324,51 @@ RDS supports 7 Engines: MySql,Oracle,MSSQL,Postgres,MariaDB,Aurora,IBMDB2 (MOMPM
 Here our work is to create the Db Instance and provide to the developers and this can connected by the few tools as required
 
 DynamoDB->NoSql database [this is the Non-Relational database severice provided in the AWS]
-Datawarehouse= to store the huge data we use the Datawarehouse i.e "RedShit" to store the big data we use this.
+Datawarehouse= to store the huge data we use the Datawarehouse i.e "RedShift" to store the big data we use this.
+RedShift: is to store te big data
 ElastiCache= In memory database caching service
 Cache: it is a frequently access data it is like temperory
 The ElastiCache supports two Engines one is Redis and MemcacheD (this Engines are used to manage the cache)
 DMS:if want to migrate the data from one place to other we Database Migration Service
+
+14)
+
+Route53: is a DNS service from AWS, DNS Port Number is 53 so we have 53
+R53 contains Records (i.e going to do mapping/Routing for the larger urls like when we create the ELB we get link that is shorted)
+Route53 it is the Global Service
+
+VPC=Virtual Private Cloud (max 5 vpc we can create)
+Every Region has a default VPC
+(Flow diagram AWS->Region->VPC->AZ->EC2 )
+
+Note:
+Service Quotas is a AWS Feature where we can see the limits of AWS Resources
+Launching of EC2 we have default limit of 20 EC2 to increase we need to rize the ticket as required.
+From Company to AWS we connect the Shared Internet but to avoid the data to shared to all others we have 
+
+VPN : virtual private network where we use this to connect the company to AWS
+Even in the VPN, background we have shared internet so to if we need to avoid that also we have the service called Direct Connect.
+Direct Connect is the cost is more as we need too secure connection.
+
+CloudFront: CloudFront is the Global service.
+To over come the problem of latency for other user from different locations
+we will have the Edge Location(which is cache)
+This CloudFront will give the concept off the Create Distribution
+It will which is the origin(i.e where the application is acctually hosted)
+After the giving origin we need to give the which Edge Location we need so here we can select the all Edge Locations also.
+CDN:Content Delivery Network that is used to deliver the content from the origin to the Edge Location.
+
+Note: 
+For Every Edge Location we TTL=time to Live ex:12hrs then this Edge location is no more.
+Edge Location cache Static and Dynamic data
+EL will cache based on the TTL value
+Without CloudFront:
+user->boom.com->R53->ELB->EC2 (user request flow)
+With CloudFront:
+user->boom.com->R53->CF URL->Origin 
+
+
+
 
 
 
