@@ -269,7 +269,7 @@ Key : Name of the file/Object
 S3 is Object Based Storage and Regional where here only we access not run or do something
 For the static website we can better to use the S3 instead of using the EC2 because
 the S3 is the serverless so all maintained by the AWS so here just create the Bucket->
-Upload files->Enable static website->here S3 provide the URL
+Upload files->Enable static website->here S3 provide the URL (it provides the static website hosting)
 SNS: Simple Notification Service
 SES: Simple Email Service
 SQS: Simple Queue Service 
@@ -279,7 +279,7 @@ EBS: Elastic Block Storage: Hard Disk = Volume = EBS Volume it is the block base
 When launch the EC2 instance we will have the Root Volume(example c-drive) where in that we will have or ccontain OS
 and we can have Additional volume (example D-Drive)
 EBS is a centeralized storage we can Attach and Detach the volume as required 
-EC2 supports the Server side Os not the client side 
+EC2 supports the Server side OS not the client side 
 When we launch the EC2 instance the OS with Win will ahve 30 GB volume where as if it's 
 Linux then it will have the 8/10GB as the root volume 
 The maximum volume we can set is that 16TB
@@ -288,6 +288,59 @@ To increase the volume we don't want any server down time like we don't want dow
 you can not decrease the Volume created so if any wrong we can Delete the created volume
 again create the volume as required and attach it.
 EC2 and created volumes should be in the same AZ's
+
+13)
+
+EFS: Elastic file system: the EFS is the Shared file system where the multiple EC2 instance can get connected 
+By mounting the EFS we can give the access to the EFS (EFS can be connected to the multiple EC2 instance by the concept of mount)
+EFS supports the Linux Operating System only.
+EFS is the service the that is used to share the data accross the mutiple EC2
+EFS is maintained by the AWS
+EFS works on the Protocol called NFS(Network file system)
+It is the file storage based
+EFS is the regional
+It is unlimited storage
+If we want the shared accross windows we can use FSx
+If we wnat to give shared data in different regions then we need the Replication data of the original data
+(ex: bangl we have the EFS but in MI we can't acccess this EFS if we want same data then we need to replicate it)
+
+
+SNOWFAMILY: It is the service provided by the AWS
+It as three devices (you get the physical box to upload the data in datacenter then send that to AWS)
+As if we want to upload the data to s3 in online we take lot of time to over come we have the SnowFamily
+SnowCene->It supports 8TB
+SnowEdge-> It supports 100TB
+SnowMobile->It supports PB's(peta bytes huge)
+
+Glacier= Arcchive Purpose (to zip the data which need in future but not in the present so we can zip the old data and keep it)
+It is the that not frequently used or accessed
+
+Storage Gateway: It is used to make user that to connect the any storage service as there D-drive 
+
+RDS-Relational Database Service:It is the service where we can setup, configure, maintain and manage the
+Database.
+RDS supports 7 Engines: MySql,Oracle,MSSQL,Postgres,MariaDB,Aurora,IBMDB2 (MOMPMAI)
+Here our work is to create the Db Instance and provide to the developers and this can connected by the few tools as required
+
+DynamoDB->NoSql database [this is the Non-Relational database severice provided in the AWS]
+Datawarehouse= to store the huge data we use the Datawarehouse i.e "RedShit" to store the big data we use this.
+ElastiCache= In memory database caching service
+Cache: it is a frequently access data it is like temperory
+The ElastiCache supports two Engines one is Redis and MemcacheD (this Engines are used to manage the cache)
+DMS:if want to migrate the data from one place to other we Database Migration Service
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
