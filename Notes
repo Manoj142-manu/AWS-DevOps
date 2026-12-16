@@ -337,7 +337,7 @@ Route53: is a DNS service from AWS, DNS Port Number is 53 so we have 53
 R53 contains Records (i.e going to do mapping/Routing for the larger urls like when we create the ELB we get link that is shorted)
 Route53 it is the Global Service
 
-VPC=Virtual Private Cloud (max 5 vpc we can create)
+VPC=Virtual Private Cloud (max 5 vpc we can create for region)
 Every Region has a default VPC
 (Flow diagram AWS->Region->VPC->AZ->EC2 )
 
@@ -348,7 +348,7 @@ From Company to AWS we connect the Shared Internet but to avoid the data to shar
 
 VPN : virtual private network where we use this to connect the company to AWS
 Even in the VPN, background we have shared internet so to if we need to avoid that also we have the service called Direct Connect.
-Direct Connect is the cost is more as we need too secure connection.
+Direct Connect(dedicate connection is the direct connection) is the cost is more as we need too secure connection.
 
 CloudFront: CloudFront is the Global service.
 To over come the problem of latency for other user from different locations
@@ -357,6 +357,7 @@ This CloudFront will give the concept off the Create Distribution
 It will which is the origin(i.e where the application is acctually hosted)
 After the giving origin we need to give the which Edge Location we need so here we can select the all Edge Locations also.
 CDN:Content Delivery Network that is used to deliver the content from the origin to the Edge Location.
+CloudFront can be used to do geo ristriction .
 
 Note: 
 For Every Edge Location we TTL=time to Live ex:12hrs then this Edge location is no more.
@@ -366,6 +367,74 @@ Without CloudFront:
 user->boom.com->R53->ELB->EC2 (user request flow)
 With CloudFront:
 user->boom.com->R53->CF URL->Origin 
+Entry Point for the application in the AWS are ELB or the CloudFront
+
+15)
+
+IAM-Identity and Access Management: you can control the entire AWS using IAM by providing proper
+permission to the IAM user (IAM is a access control on AWS Resources for the User.)
+(we will have the Root account/ Root user
+in that root user we create the IAM users and give the permissions )
+We have two types of account or the users:1. Root user, 2. IAM user
+Root user: root user has full permission (login with email and passw)
+IAM user: IAM user has limited permissions (login with Username/passw)
+This is Global 
+
+
+Organization: It as two types of account Management Account and Member Account 
+(here the root account can create multiple root account to manage this member root account we need Organization)
+This Organization need or by SCP-Service Control Policies to manage all this member accounts
+
+Trusted Advisor :this provide the notifications of if you use this service what happens(like 5 notifications are free next will be charged)
+
+AWS Inspector: this inspect ,is that all fine 
+
+CloudWatch: This the service used for the Monitoring (when we launch the EC2 we declare the required things like cpu, memory..
+so all this should be monitor it and then cloudwatch get activated by alarms)
+It can monitor all service and performance
+In CloudWatch we create the CloudWatch Alarms
+It as the Metrics(CPU,Network,Disk..etc)
+we have two types of monitoring 
+1. Basic Monitoring: you will get the data points evry 5min 
+It is FREE (Default)
+2. Detailed Monitoring: You will get the data evry 1min (it is billed)
+
+
+CloudTrail: Monitor entire AWS Environment like to know who and what and when it was done 
+like for auditing etc..
+All events are loged here
+
+Config = Monitoring the changes in AWS resources
+Like if any one change the exisisting service like EC2 memory increase or cpu increase like that to track we need this)
+
+Security Services:
+Encryption in Transit: while data is moving we encrypt by https
+ACM-Amazon Certificate Manager: to get the certifacte for the http to https 
+Encryption at Rest: while data is at rest
+Encryption Keys we use KMS:Key Management Service
+
+Secret Manager = To all secret managings like username passw
+
+AWS Backup: Centrally manage and automate backups across AWS Services
+
+WAF=Web Application Firewall:Protect your web application from common web exploits (this Global)
+
+AWS Sheild = Managed DDoS Protection service
+
+AWS Support : Basic support,developer,business...
+only basic support is the free .
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
