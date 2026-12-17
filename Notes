@@ -439,6 +439,30 @@ we need to install the AWS CLI
 we need to authenticate by the keys we have (access key , and secerate key)
 you can only create two sets of access key and secreate key
 
+IAM Groups: It is the collection IAM users
+The nested groups can't be created like group under group 
+To give the permission for the users together without indivitual
+The maximum 10 policies(Policies contains permission) can added to the group 
+
+Note:
+Policies are written in json formate
+
+Policies Generator: To create the policies
+Manage Policie create and manage by AWS (User based permision)
+Inline Policie is the costumer managed policies (Resource Level permision)
+
+ARN= Amazon Resource Number (as in the json we can't use directly use the names so we use ARN to create the name and put in json )
+It is the identifier in the IAM Policies in the Json file 
+
+IAM ROLES (Important): (ROLE=temporay access without credentials)
+Two service do not talk to each other until Roles come into picture
+I want to talk S3 from the 
+
+
+
+
+
+
 
 
 
