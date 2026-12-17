@@ -424,6 +424,20 @@ AWS Sheild = Managed DDoS Protection service
 AWS Support : Basic support,developer,business...
 only basic support is the free .
 
+16) is Revising
+
+17)  DeepDive Starts
+
+
+IAM Service: It is completely free
+For Every Root Account we need to configure MFA(Multi-factor Authentication) because to 
+secure the AWS Account
+There are 2 ways to ACCESS AWS 
+1. Console  Access (GUI)
+2. Programmatical access (CLI,SDK's(software development kit),Develoer tools)
+we need to install the AWS CLI 
+we need to authenticate by the keys we have (access key , and secerate key)
+you can only create two sets of access key and secreate key
 
 
 
