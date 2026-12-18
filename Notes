@@ -456,7 +456,42 @@ It is the identifier in the IAM Policies in the Json file
 
 IAM ROLES (Important): (ROLE=temporay access without credentials)
 Two service do not talk to each other until Roles come into picture
-I want to talk S3 from the 
+I want to talk S3 from the EC2 so here Trusted Entity=EC2 and Permissions=S3
+
+Identity Provider / Federation / Identity Center:
+SSO-Single Sign On: like if you sign in once you can sign into multiple accounts
+Active Directory/Domain Controller: we create the Domain users like who all are there in the Domain user 
+they login to any Desktop in the company instead of creating the local user for every desktop
+
+In AWS Active Directory is the Known as Directory Services (It use the protocol with LDAP)
+Lightweight Directory Access Protocol
+
+Company should get federated to the AWS to use (by SAML)
+
+
+19)
+
+What is SAML?
+Security Assertion Markup Language 2.0(SAML) is a open federation standard that allow an Identity Provider(IDP)
+to authenticate users and pass identity and security information about them to a Service Provider (SP), This information is sent in XML document
+
+Identity Center: create the users here and can give the required member account.
+as the users are created here this users Federated users (This is the AWS to AWS)
+
+IAM-TAGS : This are the Key-Value pair for throught the AWS services like to know about that service 
+ex:when we go for shoping we see the tag to know about everything
+
+IAM Credentials Report:Checks the status of IAM users' security credentials
+
+IAM Access Advisor: Shows when an IAM user, role, group, or policy last attempted to access AWS services.
+
+Access Analyzer:Identifies unintended access to AWS resources and helps review permissions.
+
+AWS Account ID : it is 12 digits so we create the Alias name
+
+
+
+
 
 
 
