@@ -489,6 +489,31 @@ Access Analyzer:Identifies unintended access to AWS resources and helps review p
 
 AWS Account ID : it is 12 digits so we create the Alias name
 
+20) Here starts the Practicals of IAM 
+
+* First login as root user and create the IAM user 
+* search the required service 
+* Search IAM service
+* create the alias for ur account near the account ID
+* Below we get the URL where we can give the sign link to the IAM user and that link same for all the IAM user
+* and the alias is same for all IAM users
+* Create the IAM user and there are three steps to create the user 
+from here check what all it is asking 
+IAM user's password will be visible only one time so download the file for best way.
+See Permisions 
+Create Groups 
+if the IAM user's forget the password it can be reset--> Security Credentilas --> Manage Console Access-->Reset password 
+we can Revoke the active Sessions as well
+if any one IAM user access can be disabled follow the same reset way only
+Set MFA for the root account
+Note: 
+CloudShell:is a browser based CLI 
+
+21)
+
+
+
+
 
 
 
