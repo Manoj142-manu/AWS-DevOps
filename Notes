@@ -509,9 +509,18 @@ Set MFA for the root account
 Note: 
 CloudShell:is a browser based CLI 
 
-21)
+21) Practical
 
+* Create the Policie for the IAM user
+* Create the Role
+* Create analyser for thr external user
+* Go for the Organization for the organization we need rwo accounts.
+* Go to Identity Center create the user and the SOS concept is done here.
 
+Note:
+STS: Security Token Service (STS)
+is used to create and provide the trusted user with temporary security credential that can control access to your
+AWS resources.
 
 
 
