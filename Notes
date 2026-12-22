@@ -525,10 +525,244 @@ AWS resources.
 
 22) notes gone here(seen 21-12-2026) 
 
+AWS EC2 – Mentor Notes
+1. Introduction to EC2
+- EC2 stands for Elastic Compute Cloud.
+- EC2 is a web service provided by AWS that provides resizable compute services in the cloud.
+- EC2 is a Regional service.
+- Servers / VM = EC2 Instances.
+- Resizable = Scale Up / Scale Down / Scale Out / Scale In.
+- 750 hours FREE per month.
+- Pricing = Pay as you go.
+- Pay every hour.
+Instance Termination:
+
+- 5 minutes → Terminated.
+
+EC2 Instance Actions:
+- Launch
+- Running → Bill
+- Stop → No Bill
+- Start
+- Reboot
+- Terminate → No Bill
+2. Pricing Models in AWS
+A. On-Demand Instances
+- Fixed Price (Hourly).
+- Pay for what you have used.
+- Pay every hour.
+- No Commitments.
+- No Upfront Payment.
+- No Predictable Usage.
+B. Reserved Instances
+- Long-term commitment.
+- 1 or 3 years.
+- Upfront Payment (Full, Partial).
+- 72% discount on hourly price.
+- Predictable Usage.
+Standard RI:
+- 72% discount.
+- Suitable for longer workloads.
+Convertible RI:
+- Long workloads with flexible instances.
+- 66% discount.
+- You can buy and sell RIs in the RI Marketplace.
+C. Spot Instances
+- Bidding.
+- Auctioning.
+- Huge capacity for cheaper price.
+- 90% discount.
+- Can lose instances.
+- Most cost-effective instances in AWS.
+D. Dedicated Hosts
+- Book entire physical machine.
+- Control on instance placements.
+E. Dedicated Instances
+- No other customer will share your hardware.
+- No control on instance placements.
+F. Capacity Reservation
+- Reserve the capacity in a specific AZ for any duration.
+- No time commitment.
+3. Savings Plan
+- Same as RI but it has little bit more different strategy.
+- 1 or 3 years commitment to the amount of usage.
+- Get discount based on long-term usage.
+- Lock to specific instance family and Region.
+- Flexible across instance size, OS and tenancy.
+4. EC2 Tenancy
+Shared Tenancy
+- Multiple EC2 instances run on the same physical host machine.
+- Hardware is shared.
+- Hypervisor manages the instances.
+Components:
+1. EC2 Instances
+2. Hypervisor
+3. Hardware
+4. Host Machine
+5. Tenancy = Shared
+Dedicated Tenancy
+- Physical hardware is dedicated.
+- No other customer shares the hardware.
+- Hypervisor manages the EC2 instance.
+Components:
+1. EC2 Instance
+2. Hypervisor
+3. Hardware
+4. Host Machine
+5. Tenancy = Dedicated
+5. EC2 Families / Instance Types
+Instance Types:
+- General Purpose
+- Memory Instances
+- CPU Instances
+- Storage Instances
+- GPU Instances
+Instance Type = CPU + Memory
+Instance Type	RAM	vCPU
+t2.nano	0.5 GB	1 vCPU
+t2.micro	1 GB	1 vCPU
+t2.small	2 GB RAM	—
+t2.medium	—	—
+t2.large	—	—
+t2.xlarge	—	—
+6. Burstable Performance Instance – Credit Specification
+- CPU as Credits in runtime.
+- Billable.
+- CPU credits depend upon instance type.
+- EC2 instance will enter into burstable mode and give high performance for a limited period of time only.
+- t2/t3 supports Credit Specification for now.
+Example:
+- t2.small
+- 2 vCPU + 6 vCPU.
+7. Scalability
+Scalability = Scale Up and Scale Down
+- Increasing the capacity of the instance.
+- Scalability can be achieved by changing the instance type.
+- You need to STOP the EC2 instance to change the instance type.
+- For changing the instance type, we need DOWNTIME.
+Data Loss:
+- Anytime Scale Up → No Data Lost.
+- Anytime Scale Down → No Data Lost.
+- Data is not lost because data is stored in EBS Volumes.
+
 23) notes gone here (21-12-2026)
 
+AWS EBS Volumes, Snapshots and Instance Store Volumes
+1. SNAPSHOTS
+Snapshot is a point in time copy of the Volume.
+Backup of the Volume is called Snapshot.
+EBS Snapshots are created from EBS Volumes.
+You can create Snapshots from Volumes.
+EBS Volume ------> EBS Snapshots ---> EBS Volumes.
+You cannot attach snapshot to the EC2 instance, you have to create a volume and attach to the EC2 instance.
+It is not possible to login or use the Snapshots directly.
+Snapshots are stored in S3 (AWS S3).
+Snapshots are Visible from the EC2 Console.
+Snapshots doesnt have any AZ's.
+Snapshots are Regional.
+By default Snapshots are Private, if required make it public.
+You can copy the snapshot from one region to another region in same account.
+You can share the snapshot from one AWS account to another AWS account using ID.
+EBS Volumes cannot be moved directly, create a Snapshot and move.
+EBS Volumes are created from EBS Snapshot.
+Instance Store Volumes are created from a template stored in S3.
+Snapshot LOCK
+Lock the snapshot for certain period, it can be deleted.
 
+Governance Mode = Lock for certain period and unlock anytime.
+Compliance Mode = Lock for certain period but cannot unlock in that period or until period expires.
+EBS Snapshot Tiers
+Standard Tier (default)
+Archive Tier
+Move the snapshot to an Archive tier that is 75% cheaper.
+Takes 24 to 72 hours for restoring from archive.
+Restoring is Billable.
+When the Snapshot is in Archive Tier, we cannot create Volumes, restore it to Standard.
+RecycleBin
+By default RecycleBin is not enabled.
+Setup rules to retain deleted snapshots so you can recover them after accidental deletion. (Retention Period 1 day to 1 Year).
+Apply for all resources using Tags.
+Fast Snapshot Restore (FSR) - Billable
+Forceful initialization of snapshot to have no latency on the first use.
+Encryption
+By default, snapshots are not Encrypted.
+Encryption and Decryption is managed by AWS.
+NOT Encrypted --> NOT Encrypted
+Encrypted --> Encrypted
+NOT Encrypted --> Encrypt (Copy Option)
+All Encryption Keys are stored in KMS (Key Management Service).
+2. EBS VOLUMES
+Persistent Storage / Permanent.
+If you STOP and START the EC2 instance, DATA IS NOT LOST.
+EBS Volume Max Size = 16TB.
+EBS Volumes are Billable.
+Reboot = Data is NOT LOST.
+Types of EBS Volumes
+General Purpose (gp2, gp3) - SSD = General Purpose.
+Provisioned IOPS (io1, io2) - SSD = High Performance io2 - 64TB.
+Throughput(st1) - HDD = Frequently access data with cheaper price.
+Cold(sc1) - HDD = Not Frequently access data with Cheaper Price.
+Magnetic(standard) - HDD = Previous Generation.
+Solid State Drive - Faster, Hard Disk Drive - Slower.
+Input Output Per second - IOPS.
+Default Volume Type for Windows - gp2, Linux - gp3.
+io1, io2 and gp3 are IOPS values configurable.
+The more IOPS that you give, we get more performance and bill also.
+gp2 has default IOPS = 1:3 = 1GB : 3IOPS -> IOPS not configurable.
+Root volume supports these volume types (gp2, gp3, io1, io2 and standard).
+Root Volume doesnt support st1 and sc1.
+Additional volumes support ALL TYPES.
+io1/io2 can be multi - attached.
+Upto 16 EC2 instances at a time can be attached.
+3. INSTANCE STORE VOLUMES (ISV)
+Not Persistent Storage / Temporary Volumes.
+If you STOP and START the EC2 instance DATA IS LOST.
+Instance Store Volumes are FREE.
+Ephemeral Storage.
+If you terminate the EC2 instance, by default ROOT volume will also be deleted because "delete on termination" is Enabled.
+If you terminate the EC2 instance, by default Additional volume will NOT be deleted because "delete on termination" is Disabled.
+Based on the instance type you select mostly big instance type, you will get the instance store volumes attached automatically by AWS for FREE.
+Reboot = Data is NOT LOST.
+4. EBS STATUS CHECKS
+Status Checks - 2
+Instance Status Check = Hardware.
+System Status Check = Software.
+2/2 checks are passed - can login to EC2 instance.
+1/2 checks are passed.
+0/2 checks are passed } Cannot login to the EC2 instance.
+Solution
+Solution is just to STOP and START the EC2 instance.
+Dont terminate the EC2 instance when you get 1/2 or 0/2, simply STOP and START.
+EBS status Check.
+EBS and Instance Store Volumes
+EBS volumes are network attached drives with good but limited performance.
+If you need a high performance hard disk, use ISV.
+But Risk of data lost.
+Customer need to take care of the data inside ISV.
+EBS
+Stop and Start = Jump = Data is NOT LOST.
+Reboot = No Jump = Data is NOT LOST.
+Terminate ---> Data is LOST.
+Instance Store Volumes
+Stop and start = Jump = Data is LOST.
+Reboot = No Jump = Data is NOT LOST.
+Terminate ---> Data is LOST.
+5. HOW TO MOVE A VOLUME FROM 1 AZ TO ANOTHER AZ
+CROSS TASK
+Devara Instance (1a) → KGF Instance (1b)
 
+Devara Volume:
+
+Create Snapshot (devera).
+Create Volume (devera) from Snapshot in another AZ (1b).
+Attach the Volume to KGF Instance (1b).
+KGF Volume:
+
+Create Snapshot (kgf).
+Create Volume (kgf) from Snapshot in another AZ (1a).
+Attach the Volume to Devara Instance (1a).
+
+24)
 
 
 
