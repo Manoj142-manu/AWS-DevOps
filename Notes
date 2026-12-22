@@ -718,7 +718,7 @@ Upto 16 EC2 instances at a time can be attached.
 Not Persistent Storage / Temporary Volumes.
 If you STOP and START the EC2 instance DATA IS LOST.
 Instance Store Volumes are FREE.
-Ephemeral Storage.
+It is also known as Ephemeral Storage.
 If you terminate the EC2 instance, by default ROOT volume will also be deleted because "delete on termination" is Enabled.
 If you terminate the EC2 instance, by default Additional volume will NOT be deleted because "delete on termination" is Disabled.
 Based on the instance type you select mostly big instance type, you will get the instance store volumes attached automatically by AWS for FREE.
@@ -762,7 +762,55 @@ Create Snapshot (kgf).
 Create Volume (kgf) from Snapshot in another AZ (1a).
 Attach the Volume to Devara Instance (1a).
 
+There are the 6 states in the EC2 they are like 
+start/stop, shutting,terminating like that we have 6 states 
+
+Root volumes are not default encrypted
+Note: we need Crosstalk 
+
+
 24)
+
+Image: copy of the OS is called images 
+AWS Provides the ready images based the OS like (windows or the lenuix)
+
+AMI: Amazon Machine Image: it is the copy of entire EC2 instance 
+it is private by default we can make it public also
+it can be copied for different accounts also
+for autoscaling we will be creating the one more EC2 instance but we need it is auto right so we need this images 
+if we build it is the custom AMI
+if the AWS builder create the AMI is known as the GoldenAMI
+When you create the AIM then the snapshots of it also is been created 
+
+Note:
+EC2 instances launched with the ISV backed AMI cannot be stoped it should be terminated.
+
+Note: for the login into the EC2 server
+IP=it is provided by the AWS
+Username=ec2-user / administrator
+password: Here we get the concept of KEY-PAIR (combination of Public Key and Private Key)
+Private key we will have and Public key is with AWS
+By .pem file we can get the login here (we can crete the .pem file which as the private key of the user)
+once the .pem file is been attached to the EC2 then it should been maitained safe 
+with one .pem file we will have the different private passward  for the different users
+
+
+Note:For connections
+For connecting the windows we use RDP 
+RDP=port no. 3389= Remote Desktop tool
+
+Linux= SSH 22= Putty / Mobaxterm
+Putty we use for the AWS(it doesn't support the .pem file we need to convert it to .ppk by the puttygen)
+Mobaxterm for the DevOps
+
+
+
+
+
+
+
+
+
 
 
 
