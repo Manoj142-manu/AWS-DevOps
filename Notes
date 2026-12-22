@@ -803,6 +803,41 @@ Linux= SSH 22= Putty / Mobaxterm
 Putty we use for the AWS(it doesn't support the .pem file we need to convert it to .ppk by the puttygen)
 Mobaxterm for the DevOps (22-12-2026)
 
+25)
+
+Cluster Networking Instances :
+- Cluster = Group of Servers / EC2 instances ---> This group is called Placement Group.
+
+- When you launch a new EC2 instance, the EC2 service will place the instance such a way that all your instances are spread out across diff hardware.
+Types of Placement Groups
+1. Cluster Placement Group: Grouping the instances in same / single AZ / Same Rack, high performance, Risk.
+
+2. Spread Placement Group: EC2 instances are spread across AZ's. High HA, Critical Application.
+- Per 1 AZ = 7 Instances.
+3. Partition Placement Group: Across AZ's. Max Partitions = 7.
+- 1 Partition can have 100's of EC2 instances.
+Diagram Notes
+- P1 – Different Hardwares
+- P2 – Different Hardwares
+- P7 – Different Hardwares
+
+
+Security Groups:
+Firewall = Security Group (firewall is known as the security group in AWS)
+For every instance we need to attach the security group
+In security groups the inbound rules are denyed default we need to just allow the required ones we can't denyed any protocols
+We can use the deafult security groups and also we create the security groups 
+Note:
+Always Inbound rules are denyed
+and Always Outbound rules are allowed
+Security Gruops are Statefull
+Security Groups is used accross all sservices
+In security groups we need to give in that group (Protocol port source)
+Giving the Security Group for each service is the Piping
+
+NACL: NACL is the subnet level 
+
+
 
 
 
