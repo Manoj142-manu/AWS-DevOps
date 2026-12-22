@@ -801,7 +801,7 @@ RDP=port no. 3389= Remote Desktop tool
 
 Linux= SSH 22= Putty / Mobaxterm
 Putty we use for the AWS(it doesn't support the .pem file we need to convert it to .ppk by the puttygen)
-Mobaxterm for the DevOps
+Mobaxterm for the DevOps (22-12-2026)
 
 
 
