@@ -835,7 +835,16 @@ Security Groups is used accross all sservices
 In security groups we need to give in that group (Protocol port source)
 Giving the Security Group for each service is the Piping
 
-NACL: NACL is the subnet level 
+NACL: NACL is the subnet level (refer the image)
+
+26) from here pdf
+
+Autoscaling:
+is the three types :
+1. Manual scaling
+2. schedule scaling
+3. Dynamic scaling 
+The Launch Templates should be created to make sure the Autoscaling working
 
 
 
