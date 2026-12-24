@@ -846,6 +846,27 @@ is the three types :
 3. Dynamic scaling 
 The Launch Templates should be created to make sure the Autoscaling working
 
+27)
+
+Types of IP's
+There are three IP's 
+1. Public IP: It is not necesery 
+and this been provideed by the aws
+It is the Dynamic IP
+2. Private IP: The IP which is assinged by default (this IP starts from 172.31 series)
+and this is mandatory
+these is also static
+Two instance will talk to each other is by private IP only
+3. Elastic IP(EIP): These IP is the Static IP 
+It is cost because we need to reserve it so 
+So AWS will give 5 Elastic IP's free 
+In Details section we have the 
+Instance Meta-data=data about instance
+curl http://169.254.169.254/latest/meta-data/ (for cmd )
+GA's
+User-data = bootstrap script (here we can write the script that can have whatever we need like during the launching the EC2 this get auotomatically)
+
+
 
 
 
