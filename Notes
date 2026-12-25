@@ -864,8 +864,11 @@ In Details section we have the
 Instance Meta-data=data about instance
 curl http://169.254.169.254/latest/meta-data/ (for cmd )
 GA's
-User-data = bootstrap script (here we can write the script that can have whatever we need like during the launching the EC2 this get auotomatically)
+User-data = bootstrap script (here we can write the script that can have whatever we
+need like during the launching the EC2 this get auotomatically)
 
+
+28) Practicle of EC2 and Revision Done here:
 
 
 
