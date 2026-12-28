@@ -871,6 +871,16 @@ need like during the launching the EC2 this get auotomatically)
 28) Practicle of EC2 and Revision Done here:
 29) Practicle of EC2 
 launch the EC2 instance and check with like we stop what happens and rebout what happens and terminate
+30) It is the complete EC2 practicle js here
+
+31) Images: Practicles 
+Here how to create the Images and snapshots for the created instances 
+
+When you create the image during the creating the image we can increase the root volume
+The instance store volumes we create during the creating the image we can create the 24 instance store volumes
+
+
+
 
 
 
