@@ -878,6 +878,19 @@ Here how to create the Images and snapshots for the created instances
 
 When you create the image during the creating the image we can increase the root volume
 The instance store volumes we create during the creating the image we can create the 24 instance store volumes
+launch EC2 create the text file create AMI and login to other EC2
+
+32) peacticle on the Volumes 
+
+so create the EC2 instances in windows and create the volume attach that to the instances
+take hands on for the attaching and dettaching the volumes
+check the availability zones for the exact opperations
+
+Note:
+Life cycle Manager: That manages the automatic of the snapshots or the screenshots 
+Cross-Region copy : for the disaster recovery we need Cross-Region Copy
+
+Task change the additional volumes for the different EC2 instance
 
 
 
