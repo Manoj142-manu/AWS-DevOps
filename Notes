@@ -892,6 +892,23 @@ Cross-Region copy : for the disaster recovery we need Cross-Region Copy
 
 Task change the additional volumes for the different EC2 instance
 
+33) Load Balancer Practicles
+
+User data file script:
+#!/bin/bash
+yum install httpd -y
+service httpd start
+chkconfig httpd on
+mkdir /var/www/html
+echo 'Hey!! This is my First Website on EC2 Server-1!" > /var/www/html/index.html
+
+sticyness 
+root based and path based we need to route the load balance
+
+
+
+
+
 
 
 
